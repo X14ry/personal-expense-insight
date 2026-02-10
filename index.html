@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Expense Insight</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginSection">
+    <div class="login-card">
+        <h2>Welcome !</h2>
+        <p>Track. Analyze. Improve spending.</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <div id="loginError"></div>
+    </div>
+</div>
+
+<!-- MAIN APP -->
+<div class="container" id="app">
+
+    <div class="header">
+        <h1>Personal Expense Insight</h1>
+        <button onclick="toggleTheme()">Toggle Theme</button>
+    </div>
+
+    <div class="input-section">
+        <input type="text" id="name" placeholder="Expense name">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+        </select>
+
+        <select id="period">
+            <option value="daily">Daily</option>
+            <option value="monthly">Monthly</option>
+        </select>
+
+        <input type="number" id="budget" placeholder="Set budget">
+
+        <button onclick="addExpense()">Add Expense</button>
+        <button onclick="resetData()">Reset</button>
+        <button onclick="exportCSV()">Export CSV</button>
+    </div>
+
+    <!-- Budget progress -->
+    <div class="budget-bar">
+        <div id="budgetFill"></div>
+    </div>
+
+    <div class="total">Total: Rs <span id="total">0</span></div>
+    <div class="warning" id="budgetWarning"></div>
+    <div class="insight" id="insightMsg"></div>
+
+    <!-- Expense cards -->
+    <div id="expenseCards" class="cards"></div>
+
+    <canvas id="chart" width="500" height="200"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

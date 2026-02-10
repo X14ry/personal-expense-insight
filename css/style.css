@@ -1,0 +1,119 @@
+body{
+    font-family: "Segoe UI",sans-serif;
+    margin:0;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+}
+
+/* LOGIN */
+#loginSection{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-card input{
+    display:block;
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+.login-card button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#00c6ff;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#loginError{color:red;margin-top:10px}
+
+/* APP */
+.container{
+    display:none;
+    max-width:1100px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.input-section input,
+.input-section select,
+.input-section button{
+    padding:10px;
+    margin:5px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.card{
+    background:#f4f6ff;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{transform:scale(1.05)}
+
+.category{
+    font-size:12px;
+    padding:5px 10px;
+    border-radius:12px;
+    display:inline-block;
+    margin-top:5px;
+}
+
+.Food{background:#ffccbc}
+.Travel{background:#b2ebf2}
+.Shopping{background:#e1bee7}
+.Bills{background:#c8e6c9}
+
+/* Budget bar */
+.budget-bar{
+    width:100%;
+    background:#ddd;
+    height:12px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+#budgetFill{
+    height:12px;
+    background:#ff5252;
+    width:0%;
+    border-radius:10px;
+}
+
+/* Messages */
+.total{font-size:22px;font-weight:bold;margin-top:10px}
+.warning{color:red;font-weight:bold}
+.insight{color:green;font-weight:bold}
